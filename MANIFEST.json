@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr2",
+ "files": {
+  "KSR2_REPORT.json": "48c74dd42e7e7d9728b52a2f1e76ef9c55e83a6e796bfca5dccebb61db32ec3b",
+  "KSR2_PREREGISTRATION.json": "8547d6450a499fb856d66bc2d97355a69f19b45e89d71ed4a77a74b9e0dd8ce4"
+ },
+ "count": 2
+}
